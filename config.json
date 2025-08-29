@@ -1,0 +1,16 @@
+{
+    "data_parallel_size": 2,
+    "training_config": {
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "epochs": 10,
+        "micro_batch_size": 8,
+        "num_steps": 1000
+    },
+    "model_config": {
+        "model_name": "gpt2",
+        "num_layers": 12,
+        "hidden_size": 768,
+        "vocab_size": 50257
+    }
+}
